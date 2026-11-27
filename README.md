@@ -12,6 +12,7 @@ A complete **single-cycle MIPS32 processor** (CPI = 1), built from logic gates, 
 The processor was then extended with **two custom instructions** that are not in the MIPS ISA.
 
 > **Course:** *Estructura de Computadors* (Computer Structure), Universitat Rovira i Virgili (URV), Tarragona. Academic year 2023/24.
+>
 > **Authors:** Rafael Pino Rodríguez and Arnau Faura Ciré (pair project).
 
 ---
